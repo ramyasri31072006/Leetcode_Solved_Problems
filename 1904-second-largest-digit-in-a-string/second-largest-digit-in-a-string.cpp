@@ -10,7 +10,7 @@ public:
         while(!(pq.empty())){
             int f=pq.top();
             pq.pop();
-            while(!(pq.empty())&&pq.top()!=f){
+            if(!(pq.empty())&&pq.top()!=f){
                 return pq.top();
             }
         }
